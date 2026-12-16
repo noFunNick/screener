@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:14:37.997Z",
+  "generated_at": "2026-12-16T06:03:17.336Z",
   "symbols_considered": 600,
   "symbols_with_metrics": 588,
   "min_industry_count": 4,
@@ -23,7 +23,7 @@
     "Radio And Television Broadcasting And Communications Equipment",
     "Investment Bankers/Brokers/Service",
     "Electric Utilities: Central",
-    "Finance: Consumer Services"
+    "Department/Specialty Retail Stores"
   ],
   "rankings": [
     {
@@ -40,10 +40,10 @@
       "industry": "Mining & Quarrying of Nonmetallic Minerals (No Fuels)",
       "count": 4,
       "adx_median": 27.45,
-      "rel_vol_median": 1.15,
+      "rel_vol_median": 1.16,
       "rel_vol_5d_median": 1.02,
       "breadth": 0.5,
-      "industry_score": 72.05,
+      "industry_score": 72.06,
       "rank": 2
     },
     {
@@ -63,7 +63,7 @@
       "rel_vol_median": 1.11,
       "rel_vol_5d_median": 0.95,
       "breadth": 0.25,
-      "industry_score": 67.82,
+      "industry_score": 67.85,
       "rank": 4
     },
     {
@@ -150,10 +150,10 @@
       "industry": "Auto Manufacturing",
       "count": 8,
       "adx_median": 18.01,
-      "rel_vol_median": 1.21,
+      "rel_vol_median": 1.22,
       "rel_vol_5d_median": 1.11,
       "breadth": 0.25,
-      "industry_score": 56.21,
+      "industry_score": 56.24,
       "rank": 13
     },
     {
@@ -180,10 +180,10 @@
       "industry": "Computer Software: Prepackaged Software",
       "count": 42,
       "adx_median": 23.68,
-      "rel_vol_median": 0.9,
+      "rel_vol_median": 0.91,
       "rel_vol_5d_median": 0.93,
       "breadth": 0.119,
-      "industry_score": 53.33,
+      "industry_score": 53.37,
       "rank": 16
     },
     {
@@ -217,6 +217,16 @@
       "rank": 19
     },
     {
+      "industry": "Department/Specialty Retail Stores",
+      "count": 6,
+      "adx_median": 25.87,
+      "rel_vol_median": 0.89,
+      "rel_vol_5d_median": 0.82,
+      "breadth": 0,
+      "industry_score": 51.81,
+      "rank": 20
+    },
+    {
       "industry": "Finance: Consumer Services",
       "count": 30,
       "adx_median": 23.7,
@@ -224,16 +234,6 @@
       "rel_vol_5d_median": 0.96,
       "breadth": 0.067,
       "industry_score": 51.8,
-      "rank": 20
-    },
-    {
-      "industry": "Department/Specialty Retail Stores",
-      "count": 6,
-      "adx_median": 25.87,
-      "rel_vol_median": 0.89,
-      "rel_vol_5d_median": 0.82,
-      "breadth": 0,
-      "industry_score": 51.79,
       "rank": 21
     },
     {
@@ -283,7 +283,7 @@
       "rel_vol_median": 1.35,
       "rel_vol_5d_median": 1.06,
       "breadth": 0,
-      "industry_score": 48.56,
+      "industry_score": 48.58,
       "rank": 26
     },
     {
@@ -350,10 +350,10 @@
       "industry": "Semiconductors",
       "count": 30,
       "adx_median": 22.86,
-      "rel_vol_median": 0.72,
+      "rel_vol_median": 0.73,
       "rel_vol_5d_median": 0.76,
       "breadth": 0,
-      "industry_score": 45.04,
+      "industry_score": 45.17,
       "rank": 33
     },
     {
@@ -393,7 +393,7 @@
       "rel_vol_median": 0.97,
       "rel_vol_5d_median": 0.8,
       "breadth": 0,
-      "industry_score": 43.68,
+      "industry_score": 43.72,
       "rank": 37
     },
     {
@@ -453,7 +453,7 @@
       "rel_vol_median": 0.75,
       "rel_vol_5d_median": 0.82,
       "breadth": 0,
-      "industry_score": 36.94,
+      "industry_score": 36.95,
       "rank": 43
     }
   ]
