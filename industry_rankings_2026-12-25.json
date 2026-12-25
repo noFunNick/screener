@@ -1,0 +1,460 @@
+{
+  "generated_at": "2026-12-25T18:55:13.147Z",
+  "symbols_considered": 600,
+  "symbols_with_metrics": 588,
+  "min_industry_count": 4,
+  "top_industries": [
+    "Major Banks",
+    "Aerospace",
+    "Metal Mining",
+    "Mining & Quarrying of Nonmetallic Minerals (No Fuels)",
+    "Power Generation",
+    "Other Metals and Minerals",
+    "Major Chemicals",
+    "Oil & Gas Production",
+    "Department/Specialty Retail Stores",
+    "Commercial Banks",
+    "Biotechnology: Biological Products (No Diagnostic Substances)",
+    "Business Services",
+    "Military/Government/Technical",
+    "Restaurants",
+    "Computer Software: Prepackaged Software",
+    "Finance: Consumer Services",
+    "Packaged Foods",
+    "Building Materials",
+    "Medical Specialities",
+    "Apparel"
+  ],
+  "rankings": [
+    {
+      "industry": "Major Banks",
+      "count": 15,
+      "adx_median": 34.25,
+      "rel_vol_median": 0.27,
+      "rel_vol_5d_median": 0.85,
+      "breadth": 0,
+      "industry_score": 52.24,
+      "rank": 1
+    },
+    {
+      "industry": "Aerospace",
+      "count": 4,
+      "adx_median": 28.11,
+      "rel_vol_median": 0.43,
+      "rel_vol_5d_median": 1.01,
+      "breadth": 0,
+      "industry_score": 48.77,
+      "rank": 2
+    },
+    {
+      "industry": "Metal Mining",
+      "count": 15,
+      "adx_median": 24.08,
+      "rel_vol_median": 0.42,
+      "rel_vol_5d_median": 1.08,
+      "breadth": 0.133,
+      "industry_score": 47.58,
+      "rank": 3
+    },
+    {
+      "industry": "Mining & Quarrying of Nonmetallic Minerals (No Fuels)",
+      "count": 4,
+      "adx_median": 25.84,
+      "rel_vol_median": 0.37,
+      "rel_vol_5d_median": 1.02,
+      "breadth": 0,
+      "industry_score": 45.07,
+      "rank": 4
+    },
+    {
+      "industry": "Power Generation",
+      "count": 5,
+      "adx_median": 26.51,
+      "rel_vol_median": 0.3,
+      "rel_vol_5d_median": 0.87,
+      "breadth": 0,
+      "industry_score": 43.53,
+      "rank": 5
+    },
+    {
+      "industry": "Other Metals and Minerals",
+      "count": 5,
+      "adx_median": 21.03,
+      "rel_vol_median": 0.55,
+      "rel_vol_5d_median": 1.11,
+      "breadth": 0,
+      "industry_score": 42.95,
+      "rank": 6
+    },
+    {
+      "industry": "Major Chemicals",
+      "count": 5,
+      "adx_median": 23.11,
+      "rel_vol_median": 0.39,
+      "rel_vol_5d_median": 1.06,
+      "breadth": 0,
+      "industry_score": 42.42,
+      "rank": 7
+    },
+    {
+      "industry": "Oil & Gas Production",
+      "count": 18,
+      "adx_median": 24.76,
+      "rel_vol_median": 0.29,
+      "rel_vol_5d_median": 0.93,
+      "breadth": 0,
+      "industry_score": 41.81,
+      "rank": 8
+    },
+    {
+      "industry": "Department/Specialty Retail Stores",
+      "count": 6,
+      "adx_median": 22.49,
+      "rel_vol_median": 0.41,
+      "rel_vol_5d_median": 0.95,
+      "breadth": 0,
+      "industry_score": 41.21,
+      "rank": 9
+    },
+    {
+      "industry": "Commercial Banks",
+      "count": 8,
+      "adx_median": 25.53,
+      "rel_vol_median": 0.3,
+      "rel_vol_5d_median": 0.69,
+      "breadth": 0,
+      "industry_score": 41.01,
+      "rank": 10
+    },
+    {
+      "industry": "Biotechnology: Biological Products (No Diagnostic Substances)",
+      "count": 13,
+      "adx_median": 24.12,
+      "rel_vol_median": 0.3,
+      "rel_vol_5d_median": 0.92,
+      "breadth": 0,
+      "industry_score": 41,
+      "rank": 11
+    },
+    {
+      "industry": "Business Services",
+      "count": 14,
+      "adx_median": 23.42,
+      "rel_vol_median": 0.35,
+      "rel_vol_5d_median": 0.91,
+      "breadth": 0,
+      "industry_score": 40.97,
+      "rank": 12
+    },
+    {
+      "industry": "Military/Government/Technical",
+      "count": 5,
+      "adx_median": 20.67,
+      "rel_vol_median": 0.44,
+      "rel_vol_5d_median": 1.11,
+      "breadth": 0,
+      "industry_score": 40.76,
+      "rank": 13
+    },
+    {
+      "industry": "Restaurants",
+      "count": 7,
+      "adx_median": 23.14,
+      "rel_vol_median": 0.33,
+      "rel_vol_5d_median": 0.95,
+      "breadth": 0,
+      "industry_score": 40.7,
+      "rank": 14
+    },
+    {
+      "industry": "Computer Software: Prepackaged Software",
+      "count": 42,
+      "adx_median": 23.13,
+      "rel_vol_median": 0.35,
+      "rel_vol_5d_median": 0.91,
+      "breadth": 0,
+      "industry_score": 40.64,
+      "rank": 15
+    },
+    {
+      "industry": "Finance: Consumer Services",
+      "count": 30,
+      "adx_median": 22,
+      "rel_vol_median": 0.47,
+      "rel_vol_5d_median": 0.84,
+      "breadth": 0,
+      "industry_score": 40.63,
+      "rank": 16
+    },
+    {
+      "industry": "Packaged Foods",
+      "count": 7,
+      "adx_median": 21.39,
+      "rel_vol_median": 0.4,
+      "rel_vol_5d_median": 1.07,
+      "breadth": 0,
+      "industry_score": 40.59,
+      "rank": 17
+    },
+    {
+      "industry": "Building Materials",
+      "count": 4,
+      "adx_median": 23.84,
+      "rel_vol_median": 0.29,
+      "rel_vol_5d_median": 0.91,
+      "breadth": 0,
+      "industry_score": 40.47,
+      "rank": 18
+    },
+    {
+      "industry": "Medical Specialities",
+      "count": 5,
+      "adx_median": 21.06,
+      "rel_vol_median": 0.33,
+      "rel_vol_5d_median": 1.03,
+      "breadth": 0,
+      "industry_score": 38.77,
+      "rank": 19
+    },
+    {
+      "industry": "Apparel",
+      "count": 5,
+      "adx_median": 18.68,
+      "rel_vol_median": 0.55,
+      "rel_vol_5d_median": 0.9,
+      "breadth": 0,
+      "industry_score": 38.39,
+      "rank": 20
+    },
+    {
+      "industry": "Investment Bankers/Brokers/Service",
+      "count": 11,
+      "adx_median": 19.73,
+      "rel_vol_median": 0.36,
+      "rel_vol_5d_median": 0.91,
+      "breadth": 0,
+      "industry_score": 36.66,
+      "rank": 21
+    },
+    {
+      "industry": "Integrated oil Companies",
+      "count": 6,
+      "adx_median": 19.62,
+      "rel_vol_median": 0.32,
+      "rel_vol_5d_median": 0.98,
+      "breadth": 0,
+      "industry_score": 36.6,
+      "rank": 22
+    },
+    {
+      "industry": "EDP Services",
+      "count": 18,
+      "adx_median": 19.15,
+      "rel_vol_median": 0.38,
+      "rel_vol_5d_median": 0.92,
+      "breadth": 0,
+      "industry_score": 36.38,
+      "rank": 23
+    },
+    {
+      "industry": "Semiconductors",
+      "count": 30,
+      "adx_median": 18.55,
+      "rel_vol_median": 0.38,
+      "rel_vol_5d_median": 0.87,
+      "breadth": 0.033,
+      "industry_score": 36.22,
+      "rank": 24
+    },
+    {
+      "industry": "Precious Metals",
+      "count": 26,
+      "adx_median": 19.77,
+      "rel_vol_median": 0.34,
+      "rel_vol_5d_median": 0.86,
+      "breadth": 0,
+      "industry_score": 35.95,
+      "rank": 25
+    },
+    {
+      "industry": "Auto Manufacturing",
+      "count": 8,
+      "adx_median": 18.09,
+      "rel_vol_median": 0.42,
+      "rel_vol_5d_median": 0.91,
+      "breadth": 0,
+      "industry_score": 35.73,
+      "rank": 26
+    },
+    {
+      "industry": "Computer Manufacturing",
+      "count": 5,
+      "adx_median": 17.96,
+      "rel_vol_median": 0.39,
+      "rel_vol_5d_median": 0.93,
+      "breadth": 0,
+      "industry_score": 35.24,
+      "rank": 27
+    },
+    {
+      "industry": "Electronic Components",
+      "count": 5,
+      "adx_median": 17.68,
+      "rel_vol_median": 0.39,
+      "rel_vol_5d_median": 0.96,
+      "breadth": 0,
+      "industry_score": 35.23,
+      "rank": 28
+    },
+    {
+      "industry": "Medical/Dental Instruments",
+      "count": 6,
+      "adx_median": 18.77,
+      "rel_vol_median": 0.3,
+      "rel_vol_5d_median": 0.96,
+      "breadth": 0,
+      "industry_score": 35,
+      "rank": 29
+    },
+    {
+      "industry": "Electric Utilities: Central",
+      "count": 13,
+      "adx_median": 19.29,
+      "rel_vol_median": 0.29,
+      "rel_vol_5d_median": 0.83,
+      "breadth": 0,
+      "industry_score": 34.48,
+      "rank": 30
+    },
+    {
+      "industry": "Computer Software: Programming Data Processing",
+      "count": 16,
+      "adx_median": 16.31,
+      "rel_vol_median": 0.37,
+      "rel_vol_5d_median": 0.86,
+      "breadth": 0.063,
+      "industry_score": 33.96,
+      "rank": 31
+    },
+    {
+      "industry": "Natural Gas Distribution",
+      "count": 6,
+      "adx_median": 18.14,
+      "rel_vol_median": 0.3,
+      "rel_vol_5d_median": 0.91,
+      "breadth": 0,
+      "industry_score": 33.79,
+      "rank": 32
+    },
+    {
+      "industry": "Radio And Television Broadcasting And Communications Equipment",
+      "count": 7,
+      "adx_median": 17.65,
+      "rel_vol_median": 0.32,
+      "rel_vol_5d_median": 0.91,
+      "breadth": 0,
+      "industry_score": 33.6,
+      "rank": 33
+    },
+    {
+      "industry": "Industrial Machinery/Components",
+      "count": 21,
+      "adx_median": 16.02,
+      "rel_vol_median": 0.4,
+      "rel_vol_5d_median": 0.98,
+      "breadth": 0,
+      "industry_score": 33.44,
+      "rank": 34
+    },
+    {
+      "industry": "Biotechnology: Pharmaceutical Preparations",
+      "count": 31,
+      "adx_median": 17.92,
+      "rel_vol_median": 0.27,
+      "rel_vol_5d_median": 0.94,
+      "breadth": 0,
+      "industry_score": 33.43,
+      "rank": 35
+    },
+    {
+      "industry": "Marine Transportation",
+      "count": 7,
+      "adx_median": 17.37,
+      "rel_vol_median": 0.35,
+      "rel_vol_5d_median": 0.81,
+      "breadth": 0,
+      "industry_score": 32.91,
+      "rank": 36
+    },
+    {
+      "industry": "Telecommunications Equipment",
+      "count": 10,
+      "adx_median": 16.55,
+      "rel_vol_median": 0.33,
+      "rel_vol_5d_median": 0.89,
+      "breadth": 0,
+      "industry_score": 32.19,
+      "rank": 37
+    },
+    {
+      "industry": "Air Freight/Delivery Services",
+      "count": 6,
+      "adx_median": 15.83,
+      "rel_vol_median": 0.36,
+      "rel_vol_5d_median": 0.81,
+      "breadth": 0,
+      "industry_score": 31.28,
+      "rank": 38
+    },
+    {
+      "industry": "Real Estate",
+      "count": 4,
+      "adx_median": 14.02,
+      "rel_vol_median": 0.4,
+      "rel_vol_5d_median": 0.97,
+      "breadth": 0,
+      "industry_score": 31.03,
+      "rank": 39
+    },
+    {
+      "industry": "Package Goods/Cosmetics",
+      "count": 6,
+      "adx_median": 16.49,
+      "rel_vol_median": 0.24,
+      "rel_vol_5d_median": 0.92,
+      "breadth": 0,
+      "industry_score": 30.92,
+      "rank": 40
+    },
+    {
+      "industry": "Real Estate Investment Trusts",
+      "count": 15,
+      "adx_median": 14.86,
+      "rel_vol_median": 0.34,
+      "rel_vol_5d_median": 0.93,
+      "breadth": 0,
+      "industry_score": 30.69,
+      "rank": 41
+    },
+    {
+      "industry": "Beverages (Production/Distribution)",
+      "count": 6,
+      "adx_median": 15.86,
+      "rel_vol_median": 0.28,
+      "rel_vol_5d_median": 0.89,
+      "breadth": 0,
+      "industry_score": 30.62,
+      "rank": 42
+    },
+    {
+      "industry": "RETAIL: Building Materials",
+      "count": 4,
+      "adx_median": 14.58,
+      "rel_vol_median": 0.35,
+      "rel_vol_5d_median": 0.92,
+      "breadth": 0,
+      "industry_score": 30.46,
+      "rank": 43
+    }
+  ]
+}
